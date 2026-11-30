@@ -45,7 +45,7 @@ CARD = [
         "building",
         [
             "ML from scratch: mcmc, gp, grokking, pinn,",
-            "diffusion. 2,029 tests, all vs ground truth",
+            "diffusion. 2,050 tests, all vs ground truth",
         ],
     ),
 ]

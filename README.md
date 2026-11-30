@@ -38,7 +38,7 @@ Outside of code I'm on the math team and the All-State ARML team.
 ### ML from scratch
 
 Five repos where I wrote the core by hand and checked every claim against a
-closed form or an independent check. 2,029 tests, all CI-green, all
+closed form or an independent check. 2,050 tests, all CI-green, all
 reproducible from a fresh clone.
 
 - [**mcmc-from-scratch**](https://github.com/porth-bot/mcmc-from-scratch) `v1.3`: Metropolis-Hastings, Gibbs, HMC and NUTS in NumPy. On Neal's funnel, split R-hat says "converged" while the sampler is measurably biased.
