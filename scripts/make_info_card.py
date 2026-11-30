@@ -27,9 +27,16 @@ CARD = [
     (
         "research",
         [
-            "DeepScope, real-time deepfake detection",
+            "UMN ISyE: data-centric vision, Prof. Mou",
+            "UMN ISyE: sequential detection, Prof. Xie",
+            "JHU Zhou Lab: BodyMaps website developer",
+        ],
+    ),
+    (None, []),
+    (
+        "awards",
+        [
             "3rd Grand Award, Software Design, ISEF 2026",
-            "ChemPrint, PFAS source attribution",
             "Stockholm Junior Water Prize national finalist",
         ],
     ),
