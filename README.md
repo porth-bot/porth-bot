@@ -30,6 +30,7 @@ Outside of code I'm on the math team and the All-State ARML team.
 
 | Project | What it is |
 |---|---|
+| [**grok-in-browser**](https://github.com/porth-bot/grok-in-browser) | A one-layer transformer that learns addition mod 97 in your browser on WebGPU, in hand-written WGSL, so you can watch it memorize, stall, and then grok. [Live demo](https://porth-bot.github.io/grok-in-browser/) |
 | [**bodymaps-viewer**](https://github.com/porth-bot/bodymaps-viewer) | CT scans and organ segmentations in the browser: NIfTI parsing, slice views, volume rendering and 3D organ surfaces in raw WebGL2, with no server and no dependencies. [Live demo](https://porth-bot.github.io/bodymaps-viewer/) |
 | [**Liveline**](https://github.com/porth-bot/congressional-app-challenge) | A call screener for older adults, built with Joseph David for the 2026 Congressional App Challenge. A voice model and a words model score the call while it happens, and a family safe word comes in only when they're unsure. [Try it](https://porth-bot.github.io/congressional-app-challenge/) |
 | [**keystone**](https://github.com/porth-bot/keystone) | A calculus tutor that finds the prerequisite skill under a student's mistake, reteaches that exact gap, and checks that the fix worked. Built with Joseph David. |
@@ -42,7 +43,7 @@ closed form or an independent check. 2,050 tests, all CI-green, all
 reproducible from a fresh clone.
 
 - [**mcmc-from-scratch**](https://github.com/porth-bot/mcmc-from-scratch) `v1.3`: Metropolis-Hastings, Gibbs, HMC and NUTS in NumPy. On Neal's funnel, split R-hat says "converged" while the sampler is measurably biased.
-- [**grokking-transformer**](https://github.com/porth-bot/grokking-transformer) `v1.2`: a transformer written from the attention up that groks modular arithmetic, what controls the delay, and the Fourier circuit it ends up learning.
+- [**grokking-transformer**](https://github.com/porth-bot/grokking-transformer) `v1.2`: a transformer written from the attention up that groks modular arithmetic, what controls the delay, and the Fourier circuit it ends up learning. You can [watch the same model train in your browser](https://porth-bot.github.io/grok-in-browser/).
 - [**gp-from-scratch**](https://github.com/porth-bot/gp-from-scratch) `v1.2`: Gaussian processes in NumPy, through sparse GPs and the NTK. In a data gap, random features lose the error bar and inducing points keep it at the same cost.
 - [**pinn-from-scratch**](https://github.com/porth-bot/pinn-from-scratch) `v1.1`: physics-informed networks against mesh solvers. The high-dimensional crossover is real, and the network stops hitting its accuracy target 6 to 15 dimensions before it.
 - [**diffusion-from-scratch**](https://github.com/porth-bot/diffusion-from-scratch) `v1.0`: score-based diffusion on targets whose scores are known exactly, so every error is measured against the truth. Giving annealed Langevin 10× the compute makes it worse.

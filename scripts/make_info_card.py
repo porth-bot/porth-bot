@@ -44,6 +44,7 @@ CARD = [
     (
         "building",
         [
+            "grok-in-browser: grokking, live on WebGPU",
             "ML from scratch: mcmc, gp, grokking, pinn,",
             "diffusion. 2,050 tests, all vs ground truth",
         ],
