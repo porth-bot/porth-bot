@@ -28,7 +28,7 @@ Outside of code I'm on the math team and the All-State ARML team.
 
 ### Stuff I've built
 
-| | |
+| Project | What it is |
 |---|---|
 | [**bodymaps-viewer**](https://github.com/porth-bot/bodymaps-viewer) | CT scans and organ segmentations in the browser: NIfTI parsing, slice views, volume rendering and 3D organ surfaces in raw WebGL2, with no server and no dependencies. [Live demo](https://porth-bot.github.io/bodymaps-viewer/) |
 | [**Liveline**](https://github.com/porth-bot/congressional-app-challenge) | A call screener for older adults, built with Joseph David for the 2026 Congressional App Challenge. A voice model and a words model score the call while it happens, and a family safe word comes in only when they're unsure. [Try it](https://porth-bot.github.io/congressional-app-challenge/) |
