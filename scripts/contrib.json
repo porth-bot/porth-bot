@@ -1,14 +1,14 @@
 {
  "login": "porth-bot",
- "total": 789,
+ "total": 790,
  "start": "2025-12-21",
- "end": "2026-12-25",
+ "end": "2026-12-26",
  "max": 47,
  "busiest": {
   "date": "2026-07-03",
   "count": 47
  },
- "current_streak": 3,
+ "current_streak": 4,
  "longest_streak": 79,
  "weeks": [
   [
@@ -1594,9 +1594,12 @@
    },
    {
     "date": "2026-12-25",
-    "count": 0
+    "count": 1
    },
-   null
+   {
+    "date": "2026-12-26",
+    "count": 0
+   }
   ]
  ]
 }
